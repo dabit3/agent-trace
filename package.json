@@ -1,0 +1,31 @@
+{
+  "name": "agent-trace",
+  "version": "1.0.0",
+  "description": "Debug AI agent sessions by analyzing conversation traces. Find failure patterns, loops, and bottlenecks.",
+  "main": "index.js",
+  "bin": {
+    "agent-trace": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "debug",
+    "trace",
+    "llm",
+    "openai",
+    "anthropic",
+    "claude",
+    "gpt",
+    "tool-calling"
+  ],
+  "author": "dabit3",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0"
+  }
+}
